@@ -25,7 +25,7 @@ Grab the latest installer from the **[Releases Page](https://github.com/shag3doo
 | :--- | :--- | :--- |
 | **Windows** | `MeshSend-Setup-x.y.z-x64.exe` | Double-click to install (includes the app, right-click menu, and CLI) |
 | **macOS (Apple Silicon)** | `MeshSend-x.y.z-macOS-arm64.dmg` | Open the `.dmg` and drag **MeshSend** into **Applications** |
-| **Linux / CLI** | `meshsend-*` | Download the binary for your OS and run from terminal |
+| **Linux** | `MeshSend-x.y.z-linux-x86_64.AppImage` | Make executable (`chmod +x`) and double-click — works on Ubuntu, Fedora, Arch, Mint, SteamOS, and more |
 
 ---
 
